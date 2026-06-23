@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medan Listrik - Panduan Lengkap</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">⚡ Medan Listrik</div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#pengertian">Pengertian</a></li>
+                    <li><a href="#rumus">Rumus</a></li>
+                    <li><a href="#visualisasi">Visualisasi</a></li>
+                    <li><a href="#contoh">Contoh</a></li>
+                    <li><a href="#tips">Tips</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Medan Listrik</h1>
+                <p>Memahami Gaya Elektromagnetik yang Mengelilingi Kita</p>
+                <button class="btn-primary" onclick="document.getElementById('pengertian').scrollIntoView({behavior: 'smooth'})">Pelajari Lebih Lanjut</button>
+            </div>
+        </section>
+
+        <!-- Pengertian Section -->
+        <section id="pengertian" class="section">
+            <div class="container">
+                <h2>Apa itu Medan Listrik?</h2>
+                <div class="content-grid">
+                    <div class="content-card">
+                        <h3>Definisi</h3>
+                        <p>Medan listrik adalah daerah di sekitar muatan listrik yang masih merasakan gaya listrik. Setiap muatan listrik menciptakan medan listrik di ruang sekitarnya.</p>
+                    </div>
+                    <div class="content-card">
+                        <h3>Simbol dan Satuan</h3>
+                        <p><strong>Simbol:</strong> E</p>
+                        <p><strong>Satuan SI:</strong> Newton per Coulomb (N/C) atau Volt per meter (V/m)</p>
+                    </div>
+                    <div class="content-card">
+                        <h3>Arah Medan Listrik</h3>
+                        <p>Garis medan listrik keluar dari muatan positif dan masuk ke muatan negatif. Arah menunjukkan gaya yang dialami muatan positif uji.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rumus Section -->
+        <section id="rumus" class="section bg-light">
+            <div class="container">
+                <h2>Rumus-Rumus Penting</h2>
+                <div class="formula-grid">
+                    <div class="formula-card">
+                        <h3>Medan Listrik Muatan Titik</h3>
+                        <div class="formula">
+                            E = k · Q / r²
+                        </div>
+                        <p><strong>Keterangan:</strong></p>
+                        <ul>
+                            <li>E = Medan listrik (N/C)</li>
+                            <li>k = konstanta Coulomb (9 × 10⁹ N·m²/C²)</li>
+                            <li>Q = muatan (C)</li>
+                            <li>r = jarak dari muatan (m)</li>
+                        </ul>
+                    </div>
+
+                    <div class="formula-card">
+                        <h3>Gaya Listrik pada Muatan Uji</h3>
+                        <div class="formula">
+                            F = q · E
+                        </div>
+                        <p><strong>Keterangan:</strong></p>
+                        <ul>
+                            <li>F = gaya listrik (N)</li>
+                            <li>q = muatan uji (C)</li>
+                            <li>E = medan listrik (N/C)</li>
+                        </ul>
+                    </div>
+
+                    <div class="formula-card">
+                        <h3>Intensitas Medan Listrik</h3>
+                        <div class="formula">
+                            E = V / d
+                        </div>
+                        <p><strong>Keterangan:</strong></p>
+                        <ul>
+                            <li>E = medan listrik (V/m)</li>
+                            <li>V = potensial listrik (V)</li>
+                            <li>d = jarak (m)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contoh Soal Section -->
+        <section id="contoh" class="section bg-light">
+            <div class="container">
+                <h2>Contoh Soal dan Pembahasan</h2>
+                <div class="example-grid">
+                    <div class="example-card">
+                        <h3>Contoh 1: Medan Listrik Muatan Titik</h3>
+                        <div class="problem">
+                            <p><strong>Soal:</strong></p>
+                            <p>Sebuah muatan Q = +2 μC berada di ruang hampa. Hitung medan listrik pada jarak r = 20 cm dari muatan tersebut!</p>
+                        </div>
+                        <div class="solution">
+                            <p><strong>Pembahasan:</strong></p>
+                            <p>Diketahui:</p>
+                            <ul>
+                                <li>Q = 2 × 10⁻⁶ C</li>
+                                <li>r = 0,2 m</li>
+                                <li>k = 9 × 10⁹ N·m²/C²</li>
+                            </ul>
+                            <p>E = k·Q/r²</p>
+                            <p>E = (9 × 10⁹ × 2 × 10⁻⁶) / (0,2)²</p>
+                            <p>E = 18 × 10³ / 0,04</p>
+                            <p><strong>E = 4,5 × 10⁵ N/C</strong></p>
+                        </div>
+                    </div>
+
+                    <div class="example-card">
+                        <h3>Contoh 2: Gaya pada Muatan Uji</h3>
+                        <div class="problem">
+                            <p><strong>Soal:</strong></p>
+                            <p>Muatan uji q = +1 μC berada dalam medan listrik E = 2 × 10⁵ N/C. Berapa gaya yang dialami muatan uji?</p>
+                        </div>
+                        <div class="solution">
+                            <p><strong>Pembahasan:</strong></p>
+                            <p>Diketahui:</p>
+                            <ul>
+                                <li>q = 1 × 10⁻⁶ C</li>
+                                <li>E = 2 × 10⁵ N/C</li>
+                            </ul>
+                            <p>F = q·E</p>
+                            <p>F = 1 × 10⁻⁶ × 2 × 10⁵</p>
+                            <p><strong>F = 0,2 N</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Aplikasi Section -->
+        <section class="section">
+            <div class="container">
+                <h2>Aplikasi Medan Listrik dalam Kehidupan</h2>
+                <div class="application-grid">
+                    <div class="app-item">
+                        <h3>⚛️ Accelerometer</h3>
+                        <p>Medan listrik digunakan untuk mempercepat partikel bermuatan dalam perangkat elektronik.</p>
+                    </div>
+                    <div class="app-item">
+                        <h3>📺 Layar CRT</h3>
+                        <p>Medan listrik mengarahkan elektron untuk membentuk gambar pada layar tabung sinar katoda.</p>
+                    </div>
+                    <div class="app-item">
+                        <h3>⚡ Motor Listrik</h3>
+                        <p>Medan listrik berinteraksi dengan muatan untuk menghasilkan gerakan mekanis.</p>
+                    </div>
+                    <div class="app-item">
+                        <h3>🔬 Spektrometer Massa</h3>
+                        <p>Medan listrik memisahkan partikel berdasarkan rasio muatan-massa mereka.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+        <!-- Visualisasi Interaktif Section -->
+        <section id="visualisasi" class="section">
+            <div class="container">
+                <h2>Visualisasi Interaktif Medan Listrik</h2>
+                
+                <!-- Calculator Section -->
+                <div class="calculator-section">
+                    <div class="calc-card">
+                        <h3>Kalkulator Medan Listrik</h3>
+                        <div class="form-group">
+                            <label for="muatan">Muatan (Q) dalam μC:</label>
+                            <input type="number" id="muatan" value="1" min="0.1" step="0.1">
+                        </div>
+                        <div class="form-group">
+                            <label for="jarak">Jarak (r) dalam cm:</label>
+                            <input type="number" id="jarak" value="10" min="0.1" step="0.1">
+                        </div>
+                        <button class="btn-primary" onclick="hitungMedanListrik()">Hitung Medan Listrik</button>
+                        <div class="result" id="hasil"></div>
+                    </div>
+
+                    <div class="calc-card">
+                        <h3>Kalkulator Gaya Listrik</h3>
+                        <div class="form-group">
+                            <label for="muatanuji">Muatan Uji (q) dalam μC:</label>
+                            <input type="number" id="muatanuji" value="1" min="0.1" step="0.1">
+                        </div>
+                        <div class="form-group">
+                            <label for="medanlistrik">Medan Listrik (E) dalam N/C:</label>
+                            <input type="number" id="medanlistrik" value="100000" min="1" step="1000">
+                        </div>
+                        <button class="btn-primary" onclick="hitungGayaListrik()">Hitung Gaya Listrik</button>
+                        <div class="result" id="hasilgaya"></div>
+                    </div>
+                </div>
+
+                <!-- Visualization Canvas -->
+                <div class="visualization-container">
+                    <h3>Visualisasi Garis Medan Listrik</h3>
+                    <div class="canvas-wrapper">
+                        <canvas id="medanCanvas" width="800" height="400"></canvas>
+                    </div>
+                    <div class="control-buttons">
+                        <button class="btn-secondary" onclick="drawPositiveCharge()">Muatan Positif</button>
+                        <button class="btn-secondary" onclick="drawNegativeCharge()">Muatan Negatif</button>
+                        <button class="btn-secondary" onclick="drawDipole()">Dipol Listrik</button>
+                        <button class="btn-secondary" onclick="drawTwoBothPositive()">Dua Muatan Positif</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sifat Medan Listrik Section -->
+        <section id="sifat" class="section bg-light">
+            <div class="container">
+                <h2>Sifat-Sifat Medan Listrik</h2>
+                <div class="properties-grid">
+                    <div class="property-card">
+                        <div class="property-number">1</div>
+                        <h3>Besaran Vektor</h3>
+                        <p>Medan listrik memiliki besar dan arah. Arah ditentukan oleh arah gaya pada muatan positif uji.</p>
+                    </div>
+                    <div class="property-card">
+                        <div class="property-number">2</div>
+                        <h3>Superposisi</h3>
+                        <p>Medan listrik total adalah jumlah vektor dari medan listrik masing-masing muatan penyebab.</p>
+                    </div>
+                    <div class="property-card">
+                        <div class="property-number">3</div>
+                        <h3>Melemah dengan Jarak</h3>
+                        <p>Medan listrik berbanding terbalik dengan kuadrat jarak dari muatan. Semakin jauh semakin lemah.</p>
+                    </div>
+                    <div class="property-card">
+                        <div class="property-number">4</div>
+                        <h3>Garis Medan</h3>
+                        <p>Garis medan listrik tidak pernah berpotongan. Semakin rapat garis, semakin kuat medan listrik.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Soal Latihan Section -->
+        <section class="section">
+            <div class="container">
+                <h2>Soal Latihan Tambahan</h2>
+                <div class="exercise-grid">
+                    <div class="exercise-card">
+                        <h3>Soal 3: Medan Listrik di Titik Tertentu</h3>
+                        <div class="problem">
+                            <p><strong>Soal:</strong></p>
+                            <p>Tiga buah muatan Q₁ = +2 μC, Q₂ = +3 μC, dan Q₃ = -2 μC disusun membentuk segitiga sama sisi dengan sisi 30 cm. Hitung medan listrik di pusat segitiga!</p>
+                        </div>
+                    </div>
+
+                    <div class="exercise-card">
+                        <h3>Soal 4: Energi Potensial</h3>
+                        <div class="problem">
+                            <p><strong>Soal:</strong></p>
+                            <p>Sebuah muatan uji +5 μC berada dalam medan listrik yang memiliki potensial 10⁴ V. Hitung energi potensial listrik muatan tersebut!</p>
+                        </div>
+                    </div>
+
+                    <div class="exercise-card">
+                        <h3>Soal 5: Garis Medan Listrik</h3>
+                        <div class="problem">
+                            <p><strong>Soal:</strong></p>
+                            <p>Dua buah muatan titik Q₁ = +4 μC dan Q₂ = -4 μC berjarak 20 cm. Tentukan titik di mana medan listrik sama dengan nol!</p>
+                        </div>
+                    </div>
+
+                    <div class="exercise-card">
+                        <h3>Soal 6: Fluks Listrik</h3>
+                        <div class="problem">
+                            <p><strong>Soal:</strong></p>
+                            <p>Hitung fluks listrik melalui permukaan kubus dengan sisi 10 cm jika di pusat kubus terdapat muatan +2 μC!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tips Belajar Section -->
+        <section id="tips" class="section bg-light">
+            <div class="container">
+                <h2>💡 Tips Memahami Medan Listrik</h2>
+                <div class="tips-grid">
+                    <div class="tip-item">
+                        <h3>1. Pahami Konsep Dasar</h3>
+                        <p>Mulai dari pemahaman bahwa medan listrik adalah daerah yang mengelilingi muatan dan mempengaruhi muatan lain di sekitarnya.</p>
+                    </div>
+                    <div class="tip-item">
+                        <h3>2. Visualisasi Garis Medan</h3>
+                        <p>Gunakan gambar garis medan untuk memahami pola medan listrik. Garis keluar dari positif, masuk ke negatif.</p>
+                    </div>
+                    <div class="tip-item">
+                        <h3>3. Praktek Perhitungan</h3>
+                        <p>Lakukan banyak soal untuk terbiasa dengan rumus dan satuan yang digunakan dalam medan listrik.</p>
+                    </div>
+                    <div class="tip-item">
+                        <h3>4. Analisis Pola</h3>
+                        <p>Perhatikan bagaimana medan listrik berubah terhadap jarak dan besar muatan menggunakan kalkulator interaktif.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ringkasan Section -->
+        <section class="section">
+            <div class="container">
+                <h2>📝 Ringkasan Materi</h2>
+                <div class="summary-box">
+                    <h3>Poin-Poin Penting</h3>
+                    <ul class="summary-list">
+                        <li><strong>Definisi:</strong> Medan listrik adalah daerah di sekitar muatan yang masih merasakan gaya listrik</li>
+                        <li><strong>Simbol:</strong> E dengan satuan N/C atau V/m</li>
+                        <li><strong>Rumus Muatan Titik:</strong> E = k·Q/r² (k = 9×10⁹ N·m²/C²)</li>
+                        <li><strong>Gaya pada Muatan:</strong> F = q·E</li>
+                        <li><strong>Arah Medan:</strong> Keluar dari muatan positif, masuk ke muatan negatif</li>
+                        <li><strong>Sifat Vektor:</strong> Memiliki besar dan arah yang dapat dijumlahkan secara vektor</li>
+                        <li><strong>Intensitas:</strong> Berbanding terbalik dengan kuadrat jarak dari muatan</li>
+                        <li><strong>Prinsip Superposisi:</strong> Medan total adalah jumlah vektor dari semua muatan penyebab</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Medan Listrik - Platform Pembelajaran Fisika</p>
+            <p>Dibuat dengan ❤️ untuk pendidikan sains</p>
+            <p>Platform interaktif untuk memahami konsep fisika modern</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
